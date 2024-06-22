@@ -11,7 +11,7 @@ PNGs are actually fairly sophisticated, and support multiple internal configurat
 > [!NOTE]
 > If you'd like to know more about how it works, the [OptiPNG website has an explanation of the high-level concepts](https://optipng.sourceforge.net/pngtech/optipng.html).
 
-The utility is very easy to use, with the command syntax simply being `optipng ${file}`, with `${file}` being replaced by a path to the input file. The optimization is performed in-memory, and then if a reduction strategy was found, the file is re-written.
+Despite how complex that all sounds, the utility is very easy to use, with the command syntax simply being `optipng ${file}`, with `${file}` being replaced by a path to the input file. The optimization is performed in-memory, and then if a reduction strategy was found, the file is re-written.
 
 Full documentation is provided [via the accompanying manual](https://optipng.sourceforge.net/optipng-0.7.8.man.pdf), but a few arguments are worthy of note.
 
