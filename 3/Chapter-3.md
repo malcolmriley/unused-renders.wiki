@@ -159,9 +159,9 @@ Sometimes it's easier to understand something with pictures rather than words - 
 
 | | Low Exposure (-2.0) | Normal Exposure (0.0) | High Exposure (2.0) |
 |---|---|---|---|
-|Low Contrast|![](3/Camera-LC-LE)|![](3/Camera-LC)|![](3/Camera-LC-HE)|
-|Normal Contrast|![](3/Camera-LE)|![](3/CameraNormal.png)|![](3/Camera-HE)|
-|High Contrast|![](3/Camera-LC-HE)|![](3/Camera-HC)|![](3/Camera-HC-HE)|
+|Low Contrast|![](3/Camera-LC-LE.png)|![](3/Camera-LC.png)|![](3/Camera-LC-HE.png)|
+|Normal Contrast|![](3/Camera-LE.png)|![](3/CameraNormal.png)|![](3/Camera-HE.png)|
+|High Contrast|![](3/Camera-LC-HE.png)|![](3/Camera-HC.png)|![](3/Camera-HC-HE.png)|
 
 > [!NOTE]
 > Since the end result we're after is just a flat image, there's really no wrong answers for lighting configuration as long as you like the result. The methods discussed so far - adding a **Sky Texture** or **HDRI** - are the easy shortcuts, but they are not the only ways to add lighting to a **Scene**. There are many in-depth tutorials on the internet for how to light **Scenes** in Blender, but I have found that just these few tools alone are sufficient to produce interesting and reasonably-well lit renders for Factorio.
