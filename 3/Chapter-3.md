@@ -153,9 +153,15 @@ Once the **HDRI** is loaded, then while rotating the view around in the `Viewpor
 ### A Brief Note on Camera Properties
 There are a few other minimal-effort ways to adjust the way that a rendered **Scene** looks, and they involve Blender's simulation of real-life camera function.
 
-Just as in a real camera, Blender's **Cameras** can simulate **Exposure**, which in a real camera is the degree to which captured light is permitted to affect the film or sensor - as in a camera, these elements are *exposed* to light to produce the image. To adjust simulated **Exposure** in Blender, navigate to the `Properties Panel` → `Render Properties` → `Color Management` → `Exposure`.
+Just as in a real camera, Blender's **Cameras** can simulate **Exposure**, which in a real camera is the degree to which captured light is permitted to affect the film or sensor - as in a camera, these elements are *exposed* to light to produce the image. To adjust simulated **Exposure** in Blender, navigate to the `Properties Panel` → `Render Properties` → `Color Management` → `Exposure`. This is also where simulated film contrast (the `Look` parameter) can be adjusted for a more dramatic lighting effect.
 
-This is also where simulated film contrast (the `Look` parameter) can be adjusted for a more dramatic lighting effect.
+Sometimes it's easier to understand something with pictures rather than words - below is a table of the effects of `Exposure` and `Look` on a simple **Scene** with otherwise identical lighting:
+
+| | Low Exposure (-2.0) | Normal Exposure (0.0) | High Exposure (2.0) |
+|---|---|---|---|
+|Low Contrast|![](3/Camera-LC-LE)|![](3/Camera-LC)|![](3/Camera-LC-HE)|
+|Normal Contrast|![](3/Camera-LE)|![](3/CameraNormal.png)|![](3/Camera-HE)|
+|High Contrast|![](3/Camera-LC-HE)|![](3/Camera-HC)|![](3/Camera-HC-HE)|
 
 > [!NOTE]
 > Since the end result we're after is just a flat image, there's really no wrong answers for lighting configuration as long as you like the result. The methods discussed so far - adding a **Sky Texture** or **HDRI** - are the easy shortcuts, but they are not the only ways to add lighting to a **Scene**. There are many in-depth tutorials on the internet for how to light **Scenes** in Blender, but I have found that just these few tools alone are sufficient to produce interesting and reasonably-well lit renders for Factorio.
