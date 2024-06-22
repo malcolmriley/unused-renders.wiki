@@ -6,6 +6,11 @@ These optimizations come in two general categories: **Lossless** optimizations, 
 ## Lossless PNG Optimization
 The easiest method to apply lossless PNG optimization is through a command-line utility called OptiPNG. Like Blender, OptiPNG is both free and open source, and can be downloaded from its website [here](https://optipng.sourceforge.net). OptiPNG is intended as a successor to [PNGCrush](https://pmt.sourceforge.io/pngcrush/), which can also be used for this purpose.
 
+PNGs are actually fairly sophisticated, and support multiple internal configurations for color mode, filtering, and compressing the contained data. Since there are potentially multiple combinations of color mode, filter, and compression that can yield an identical image, it is possible that among these combinations, *one* of them leads to the smallest file size overall. Because the specific configurations that yield the smallest file size vary per image (that is to say, for a given image, the configurations to yield the smallest file size are only guaranteed to be the smallest *for that particular image*), solving this problem is nontrivial. OptiPNG (and PNGCrush) work by performing a brute force iteration over various combinations of these internal configurations, trying to find choices for color mode, bit depth, filtering, and compression that lead to the smallest file size possible without destroying any image data.
+
+> [!NOTE]
+> If you'd like to know more about how it works, the [OptiPNG website has an explanation of the high-level concepts](https://optipng.sourceforge.net/pngtech/optipng.html).
+
 The utility is very easy to use, with the command syntax simply being `optipng ${file}`, with `${file}` being replaced by a path to the input file. The optimization is performed in-memory, and then if a reduction strategy was found, the file is re-written.
 
 Full documentation is provided [via the accompanying manual](https://optipng.sourceforge.net/optipng-0.7.8.man.pdf), but a few arguments are worthy of note.
