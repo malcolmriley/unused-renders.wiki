@@ -153,7 +153,7 @@ Once the **HDRI** is loaded, then while rotating the view around in the `Viewpor
 ### A Brief Note on Camera Properties
 There are a few other minimal-effort ways to adjust the way that a rendered **Scene** looks, and they involve Blender's simulation of real-life camera function.
 
-Just as in a real camera, Blender's **Cameras** can simulate **Exposure**, which in a real camera is the degree to which captured light is permitted to affect the film or sensor - in real a camera, these elements are *exposed* to light to produce the image.
+Just as in a real camera, Blender's **Cameras** can simulate **Exposure**. In a real camera, **Exposure** refers to the degree to which captured light is permitted to affect the film or sensor - as these elements are *exposed* to light to produce the image.
 
 To adjust simulated **Exposure** in Blender, navigate to the `Properties Panel` → `Render Properties` → `Color Management` → `Exposure`. This is also where simulated film contrast (the `Look` parameter) can be adjusted for a more dramatic lighting effect.
 
