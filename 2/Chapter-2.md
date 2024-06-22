@@ -53,7 +53,7 @@ Zooming in, it is more apparent what happened. The **Solidify** modifier only ad
 
 The `Thickness` parameter affects, as the name suggests, how much thickness to add to the affected **Mesh**. The `Offset` parameter is a little more esoteric, but it essentially defines in which direction the thickness should be added (there's a more accurate and technical explanation, but this is good enough for now). By tweaking these values, one can easily create a plate of perfect thickness.
 
-But why use **Modifiers** instead of manual modeling, say by taking a cube **Mesh** and squishing it somehow? Because by using **Modifiers** (particularly, multiple *stacked* **Modifiers**) it becomes much easier to go back and tweak the underlying **Mesh** or **Modifier** parameters. This is sometimes called a **Non-Destructive Workflow**, because later work does not "destroy" the abilitiy to revise earlier work, and revising earlier work does not "destroy" the later work that has already been done.
+But why use **Modifiers** instead of manual modeling, say by taking a cube **Mesh** and squishing it somehow? Because by using **Modifiers** (particularly, multiple *stacked* **Modifiers**) it becomes much easier to go back and tweak the underlying **Mesh** or **Modifier** parameters. This is sometimes called a **Non-Destructive Workflow**, because later work does not "destroy" the ability to revise earlier work, and revising earlier work does not "destroy" the later work that has already been done.
 
 Put another way, **Modifiers** are dynamic since they can be tweaked in real-time without having to re-do old operations. In fact, let's explore an example of that right now by adding multiple modifiers to the same **Mesh**.
 
