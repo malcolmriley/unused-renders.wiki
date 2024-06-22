@@ -199,7 +199,7 @@ The effect is more obvious when combined with a `Bevel` modifier - please give i
 > This also goes some way to explain the mysterious `Harden Normals` option in the **Bevel** modifier's `Shading` parameters.
 
 ---
-This concludes Chapter 2. Hopefully, we've made some interesting gear **Meshes** with a shiny metal **Material**. There's perhaps a stylistic problem with these gears - they're a bit too clean-looking. In Factorio, even freshly-smelted metal plates have a bit of grunge to them. Fortunately, Blender can solve this problem too. In the [next chapter](Chapter-4), we will explore making more sophisticated procedural **Materials** using the **Shader Graph** system, automatically adding grit, grunge, and rust for a more Factorio-esque aesthetic.
+This concludes Chapter 3. Hopefully, we've made some interesting gear **Meshes** with a shiny metal **Material**. There's perhaps a stylistic problem with these gears - they're a bit too clean-looking. In Factorio, even freshly-smelted metal plates have a bit of grunge to them. Fortunately, Blender can solve this problem too. In the [next chapter](Chapter-4), we will explore making more sophisticated procedural **Materials** using the **Shader Graph** system, automatically adding grit, grunge, and rust for a more Factorio-esque aesthetic.
 
 > [!NOTE]
 > The remaining sections are optional, and serve as additional information as to how to create interesting gear **Meshes** manually.

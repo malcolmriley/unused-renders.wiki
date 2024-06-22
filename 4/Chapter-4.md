@@ -182,5 +182,7 @@ As can no doubt be seen, the system for generating procedural **Materials** in B
 However, **Materials** can be as complex or as simple as their designer desires them to be, and at a certain point "good enough" just has to be ... good enough.  Hopefully this chapter provided at least a cursory insight as to how the **Shader Graph** system functions, and provided the knowledge necessary to better search for more.
 
 ---
+This concludes Chapter 4. Hopefully we've created a very basic procedural **Material**. While there is certainly much room for improvement, it may not seem straightforward as to how to proceed. Gaining an intuition about how to construct a particular procedural **Material** will come with time and practice, and there are many, many tutorials on the internet that cover this topic (or demonstrate exactly how to achieve a particular effect).
+
 > [!NOTE]
 > If you'd like to download the Blender file I made for this chapter, [click here](4/C4-ProceduralMaterials.blend).
