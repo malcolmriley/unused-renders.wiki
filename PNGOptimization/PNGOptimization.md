@@ -72,7 +72,7 @@ Can you spot the difference between the following images?
 While this is technically a form of lossy reduction (since fine color data may be lost in the reduction), the effect is subtle to the point of being beneath notice, especially in lower-resolution images.
 
 > [!TIP]
-> PNG bit depth can be set to 8 using ImageMagick, via the `-depth 8` argument or `PNG32` encoder, as in `magick input.png -depth 8 output.png` or `magick input.png PNG32:output.png`, in both cases creating an 8-bit-depth version from `input.png` and save it as `output.png`
+> PNG bit depth can be set to 8 using ImageMagick, via the `-depth 8` argument or `PNG32` encoder, as in `magick input.png -depth 8 output.png` or `magick input.png PNG32:output.png`, in both cases creating an 8-bit-depth version from `input.png` and outputting it as `output.png`
 
 ### Palette Reduction
 A more destructive optimization is to reduce the number of colors in an image, known as **Palette Reduction**. This may or may not be noticable depending on the input image and size of the final palette, and so should be considered on a case-by-case basis.
